@@ -1,0 +1,5 @@
+{
+  "name": "Smart Parking Manager",
+  "description": "A web-based parking management system for tracking 15 spots with visual status indicators for AOFF, Offline, and Fast Repair workflows.",
+  "requestFramePermissions": []
+}
